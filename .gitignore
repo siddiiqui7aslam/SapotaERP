@@ -1,0 +1,11 @@
+﻿# .NET build artifacts & secrets
+**/bin/
+**/obj/
+**/appsettings.Development.json
+**/appsettings.Local.json
+
+# Node & Vite
+**/node_modules/
+**/dist/
+**/.env
+**/.env.*
